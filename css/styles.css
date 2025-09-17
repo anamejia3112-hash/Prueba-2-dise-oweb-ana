@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+#hero {
+  background: #f8f9fa;
+  padding: 100px 15px;
+}
+#cta {
+  background-color: #007bff;
+  color: #fff;
+  padding: 80px 15px;
+}
+#cta .btn {
+  background: #fff;
+  color: #007bff;
+  font-weight: bold;
+}
+#about, #contact 
+ section {
+  margin: 50px 0; /* 50px arriba y abajo */
+  padding: 20px;  /* 20px dentro de la sección */
+}
+
+.clients img {
+  max-height: 50px;
+  margin: 15px;
+}
+footer .social-icons a {
+  margin: 0 5px;
+  font-size: 20px;
+  color: #007bff;
+}
+section {
+  margin: 50px 0; /* 50px arriba y abajo */
+  padding: 20px;  /* 20px dentro de la sección */
+}
+
+.espacio {
+    display: flex;
+}
